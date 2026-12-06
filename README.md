@@ -26,7 +26,7 @@ Also by WrenTools: [Wren Offline OCR: Copy Text from Screen](offline-ocr/README.
 text from a part of a web page you select, or from a picture you choose, read on your own computer. Get it on the
 [Chrome Web Store](https://chromewebstore.google.com/detail/mfaolaapfbdmfilfgjgcpkdgfimljdpj).
 
-And [Offline PDF to Text & Markdown (with OCR)](offline-pdf-text/), which turns a PDF into plain text or
+And [Offline PDF to Text & Markdown (with OCR)](offline-pdf-text/README.md), which turns a PDF into plain text or
 Markdown on your own computer, scanned pages included. Get it on the
 [Chrome Web Store](https://chromewebstore.google.com/detail/pegdoilhklakigmdkjhabmgfbejoklbi).
 

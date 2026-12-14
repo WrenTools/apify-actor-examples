@@ -1,6 +1,6 @@
 # Offline PDF to Text & Markdown privacy policy
 
-*Offline PDF to Text & Markdown (with OCR), a Chrome extension by WrenTools. Effective 22 November 2026.*
+*Offline PDF to Text & Markdown (with OCR), a Chrome extension by WrenTools. Effective 14 December 2026.*
 
 **In short: the extension reads PDFs on your own computer and sends nothing to us or anyone else. The one thing it
 keeps is the language you last picked for scanned pages, on your computer.**
@@ -21,7 +21,8 @@ What happens to the PDF:
 - It is never sent to us or to anyone else. Apart from that one request, the extension contains no code that contacts a server; reading a dropped PDF works with your network switched off.
 - The PDF is never stored, and neither is its name, its text or the address it came from. No history is kept. The
   extension has no account, no analytics and no tracking.
-- The text is copied to your clipboard only when you press Copy, and saved as a file only when you press Save.
+- The text is copied to your clipboard only when you press Copy, and saved as a file only when you press Save. A PDF
+  you make on the Merge or extract pages tab is saved as a file only when you press Save as one PDF.
 - A PDF that needs a password is not opened, and a PDF whose owner does not allow copying its text is not read.
 
 ## What the extension keeps

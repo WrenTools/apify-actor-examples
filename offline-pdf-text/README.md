@@ -10,7 +10,7 @@ Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/
 - **Can I convert a PDF to text without uploading it?** Yes. The PDF is never sent to us or anyone else: a dropped PDF
   is read with your network switched off, and the one request the extension makes is for the PDF your tab already
   shows, from the site it came from.
-- **How do I use it?** Click the button (or press Alt+Shift+D) on a tab showing a PDF, and its reader opens beside it
+- **How do I use it?** Click the button (or press Alt+Shift+G) on a tab showing a PDF, and its reader opens beside it
   with the text. Anywhere else, it opens a page where you can choose or drop a PDF. Switch between plain text and
   Markdown, then Copy or Save it as a file.
 - **Does it read scanned PDFs?** Yes, in English, Spanish, French, German, Portuguese, Italian, Russian, Chinese
@@ -36,9 +36,9 @@ column at a time, and running heads and page numbers are left out of scanned pag
 
 ## Asks for very little
 
-It asks for two permissions. `activeTab`: it can't see a tab until you click its button or press its shortcut.
-`storage`: it remembers the language you last picked for scanned pages, on your computer, and nothing else. The
-[privacy policy](privacy.md) says what it handles.
+It asks for three permissions. `activeTab`: it can't see a tab until you click its button or press its shortcut.
+`storage`: it remembers the language you last picked for scanned pages, on your computer, and nothing else.
+`sidePanel`: it shows its reader beside the tab. The [privacy policy](privacy.md) says what it handles.
 
 ## Good to know
 

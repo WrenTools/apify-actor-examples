@@ -36,6 +36,8 @@ And [Edit Inheritance for Confluence](edit-inheritance-for-confluence/), a Confl
 
 And [Keep Pages Sorted Alphabetically for Confluence](keep-pages-sorted-for-confluence/), a Confluence Cloud app: child pages stay sorted alphabetically, A to Z or Z to A, or by date, as pages are created, renamed, moved and restored. Its pages: [documentation](keep-pages-sorted-for-confluence/documentation.md), [support](keep-pages-sorted-for-confluence/support.md), [privacy](keep-pages-sorted-for-confluence/privacy.md) and [security](keep-pages-sorted-for-confluence/security.md).
 
+And [Group Permission Report for Jira](group-permission-report-for-jira/), a Jira Cloud app: pick a group and see every project it can reach, each permission it holds there and the route that grants it, and download it as CSV. Read-only, and nothing is stored. Its pages: [documentation](group-permission-report-for-jira/documentation.md), [support](group-permission-report-for-jira/support.md), [privacy](group-permission-report-for-jira/privacy.md) and [security](group-permission-report-for-jira/security.md).
+
 Issues and questions about an example are welcome in this repository's Issues.
 
 The example code is under the MIT licence (`LICENSE`).

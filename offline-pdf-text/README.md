@@ -36,9 +36,9 @@ column at a time, and running heads and page numbers are left out of scanned pag
 
 ## Asks for very little
 
-It asks for two permissions. `activeTab`: it can't see a tab until you click its button or press its shortcut.
-`storage`: it remembers the language you last picked for scanned pages, on your computer, and nothing else. The
-[privacy policy](privacy.md) says what it handles.
+It asks for three permissions. `activeTab`: it can't see a tab until you click its button or press its shortcut.
+`storage`: it remembers the language you last picked for scanned pages, on your computer, and nothing else.
+`sidePanel`: it shows its reader beside the tab. The [privacy policy](privacy.md) says what it handles.
 
 ## Good to know
 

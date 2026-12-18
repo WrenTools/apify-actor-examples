@@ -44,6 +44,17 @@ running low, which of Confluence's rate-limit pools (the one every site shares, 
 those same counts; and one line when a space admin turns the app on or off in a space, saying only that the setting is now on
 or off. They hold no page ids, space keys, account ids, names or content. Atlassian shows us these logs for the past 30 days only; that limit is Atlassian's, not ours.
 
+## Reporting a problem
+
+The bug icon at the top of the app's tab in your space settings opens your own mail program with a message to us
+already written.
+The message lists only the app and its version, your browser and its version, your system, Confluence's language, and
+the last error message the tab showed.
+Nothing from your site is in it: not its address, a space, a page, your account or any content.
+The app itself sends nothing: you read the message, change it if you wish, and send it or not.
+If you send it, we receive what your mail program sends (your email address and the message), and use it for nothing
+but the problem you reported.
+
 ## Who sees it
 
 Wrenkit sees only those log lines, in Atlassian's developer console. We do not sell, share or analyse your data.

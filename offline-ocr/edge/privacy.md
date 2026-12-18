@@ -1,6 +1,6 @@
 # Wren OCR privacy policy
 
-*Wren Offline OCR: Copy Text from Screen, a Microsoft Edge extension by WrenTools. Effective 22 November 2026.*
+*Wren Offline OCR: Copy Text from Screen, a Microsoft Edge extension by WrenTools. Effective 18 December 2026.*
 
 **In short: the extension reads text on your own computer, remembers only your settings there, and sends nothing
 anywhere.**
@@ -45,6 +45,8 @@ it for nothing but the problem you reported.
 - `offscreen`: runs the text recognition inside the extension, in the background.
 - `contextMenus`: adds "Copy text from this image" to the menu Microsoft Edge shows when you right-click a picture.
 - `storage`: keeps your settings, above, on your computer.
+- `sidePanel`: shows the extension's own image page in the side panel, beside a page the browser does not
+  let extensions read, instead of in a new tab.
 
 It has no access to any website until you use it, and none to your browsing history.
 

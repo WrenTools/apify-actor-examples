@@ -1,6 +1,6 @@
 # Wren OCR privacy policy
 
-*Wren Offline OCR: Copy Text from Screen, a Chrome extension by WrenTools. Effective 18 December 2026.*
+*Wren Offline OCR: Copy Text from Screen, a Chrome extension by WrenTools. Effective 19 December 2026.*
 
 **In short: the extension reads text on your own computer, remembers only your settings there, and sends nothing
 anywhere.**
@@ -49,6 +49,14 @@ nothing but the problem you reported.
   let extensions read, instead of in a new tab.
 
 It has no access to any website until you use it, and none to your browsing history.
+
+## When you remove the extension
+
+When you remove the extension, your browser opens a page of ours in a new tab that asks what made you remove
+it. Its address names the extension, its version and your browser's language, and nothing else. The page runs
+no script and sets no cookie. If you tick a reason or write something and press Send, we keep what you ticked
+and wrote, with the extension's name and version and the page's language, to learn what to improve; the page
+keeps nothing else about you or your visit. If you close it, nothing is sent.
 
 ## Sharing and selling
 

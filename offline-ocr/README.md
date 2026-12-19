@@ -16,6 +16,8 @@ Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/
 - **Which languages?** English, Spanish, French, German, Portuguese, Italian, Russian, Chinese (Simplified and
   Traditional), Japanese, Arabic, Hebrew and Persian, and vertical Japanese and Chinese, all offline. It starts in your
   browser's language when that is one of them, and in English otherwise.
+- **Can it read a QR code on a page?** Yes. Drag a box over the code, or paste a screenshot of it on its page: the
+  code's text appears with a Copy button, and a web address comes with a link to open it. Nothing opens until you click.
 - **Is it free?** Yes. No account, no sign-in, no tracking.
 
 ## Reads the text in the order you would
@@ -30,8 +32,8 @@ Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/
 
 It can't see a page until you click its button, press its shortcut or choose "Copy text from this image", and then only
 the page in front of you. It remembers only your settings (the language you picked and the two line options), on your
-computer, and never what you read or where. Its permissions are `activeTab`, `scripting`, `offscreen`, `contextMenus`
-and `storage`; the [privacy policy](privacy.md) says what each one is for.
+computer, and never what you read or where. Its permissions are `activeTab`, `scripting`, `offscreen`, `contextMenus`,
+`storage` and `sidePanel`; the [privacy policy](privacy.md) says what each one is for.
 
 ## Good to know
 
@@ -46,6 +48,8 @@ and `storage`; the [privacy policy](privacy.md) says what each one is for.
 - The recognition engine and its language models are inside the extension, so the download is large (under 30 MiB).
 - Its sister extension, [Offline PDF to Text & Markdown (with OCR)](../offline-pdf-text/README.md), turns a PDF into
   plain text or Markdown on your own computer, scanned pages included.
+- Another sister extension, [Offline Photo Info](../photo-info/README.md), shows what a photo hides (the place it was taken,
+  the camera, the date) and saves a copy without it, on your own computer.
 - For many images or scanned PDFs at once, or OCR in a pipeline your code runs, there is our
   [Image & Scanned PDF OCR](https://apify.com/wrentools/scanned-pdf-image-ocr) Actor on the Apify Store. It reads them on Apify's servers,
   so the files are sent there, and costs $0.003 for each image or page it reads.

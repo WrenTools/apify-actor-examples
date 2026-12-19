@@ -1,6 +1,6 @@
 # Offline PDF to Text & Markdown privacy policy
 
-*Offline PDF to Text & Markdown (with OCR), a Microsoft Edge extension by WrenTools. Effective 18 December 2026.*
+*Offline PDF to Text & Markdown (with OCR), a Microsoft Edge extension by WrenTools. Effective 19 December 2026.*
 
 **In short: the extension reads PDFs on your own computer and sends nothing to us or anyone else. The one thing it
 keeps is the language you last picked for scanned pages, on your computer.**
@@ -50,6 +50,10 @@ and the message), and use it for nothing but the problem you reported.
 - `sidePanel`: shows the extension's reader page in the side panel, beside the tab, instead of in a new tab.
 
 It has no access to any website until you use it, none to your browsing history, and no other permission.
+
+## When you remove the extension
+
+When you remove the extension, your browser opens a page of ours in a new tab that asks what made you remove it. Its address names the extension, its version and your browser's language, and nothing else. The page runs no script and sets no cookie. If you tick a reason or write something and press Send, we keep what you ticked and wrote, with the extension's name and version and the page's language, to learn what to improve; the page keeps nothing else about you or your visit. If you close it, nothing is sent.
 
 ## Sharing and selling
 

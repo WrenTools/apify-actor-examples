@@ -3,6 +3,8 @@
 A Chrome extension by WrenTools. See what a photo hides (the place it was taken, the camera, the date) and save a copy
 without it, on your own computer. Nothing uploaded, no account.
 
+Install it from the [Chrome Web Store](https://chromewebstore.google.com/detail/jofhpjnfofbogkpnkakaieclcjkbligo).
+
 ## Quick answers
 
 - **How do I see a photo's EXIF data without uploading it?** Click the extension's button and drop, choose or paste a

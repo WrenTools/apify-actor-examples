@@ -1,6 +1,6 @@
 # Offline Photo Info privacy policy
 
-*Offline Photo Info: EXIF Viewer & Metadata Remover, a Chrome extension by WrenTools. Effective 17 December 2026.*
+*Offline Photo Info: EXIF Viewer & Metadata Remover, a Chrome extension by WrenTools. Effective 19 December 2026.*
 
 **In short: the extension reads your photos on your own computer and sends nothing to us or anyone else. It keeps
 nothing.**
@@ -38,6 +38,10 @@ page at any time.
   site. It is asked for only when you choose "Photo info" on a picture there, and never otherwise.
 
 It has no access to any website until you allow it, none to your browsing history, and no other permission.
+
+## When you remove the extension
+
+When you remove the extension, your browser opens a page of ours in a new tab that asks what made you remove it. Its address names the extension, its version and your browser's language, and nothing else. The page runs no script and sets no cookie. If you tick a reason or write something and press Send, we keep what you ticked and wrote, with the extension's name and version and the page's language, to learn what to improve; the page keeps nothing else about you or your visit. If you close it, nothing is sent.
 
 ## Sharing and selling
 
